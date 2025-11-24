@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- БАННЕР -->
+    <div class="banner">
+        <div class="banner_left">
+            <div class="logo"><img src="./img/logo.png" alt="Логотип"></div>
+            <div class="left_content">
+                <h3>С помощью нас вы сможете создать то, о чем <span>желаете!</span></h3>
+                <p>Наши возможности + опыт помогут Вам достичь огромного успеха. Мы верим в вас и знаем, что это на 100%! Вас не остановить!</p>
+                <button class="find_more_btn" id="colorBtn">Узнать больше...</button>
+            </div>
+        </div>
+        <div class="banner_right">       
+            <img src="./img/header-img.png" alt="Пример приложения" id="bannerImage">
+        </div>
+    </div>
+
+    <!-- БЛОК "Что вам необходимо?" -->
+    <section class="needed">
+        <h1>Что Вам необходимо?</h1>
+        <div class="needed_content">
+            <div class="needed_item">
+                <img src="./img/f3.png" alt="">
+                <h6>Первый блок</h6>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            </div>
+            <div class="needed_item">
+                <img src="./img/f4.png" alt="">
+                <h6>Второй блок</h6>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            </div>
+            <div class="needed_item">
+                <img src="./img/f5.png" alt="">
+                <h6>Третий блок</h6>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 ФОРМА ЗАКАЗА ПРОДУКТА / УСЛУГИ -->
+    <section class="form_container">
+        <h1>Форма заказа продукта или услуги</h1>
+        <form id="productForm" class="form">
+            <input type="text" id="prodName" placeholder="Название продукта" />
+            <input type="number" id="prodCount" placeholder="Количество" />
+            <input type="email" id="prodEmail" placeholder="Ваш e-mail" />
+            <input type="tel" id="prodPhone" placeholder="Телефон" />
+            <button type="submit">Отправить заказ</button>
+        </form>
+        <p id="resultMessage" style="margin-top:15px; font-weight:600;"></p>
+    </section>
+
+    <!-- 🟡 ФОРМА ОБРАТНОГО ЗВОНКА -->
+    <section class="form_container">
+        <h1>Форма заказа обратного звонка</h1>
+        <form action="#" class="form" id="callbackForm">
+            <input type="text" placeholder="Имя" name="name" required minlength="2">
+            <input type="email" placeholder="Введите свой e-mail" name="email" required>
+            <input type="tel" placeholder="Телефон" name="phone" required pattern="\\+?\\d{10,15}">
+            <input type="text" placeholder="Какая тема Вас интересует?">
+            <button type="submit">Отправить вопрос!</button>
+        </form>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>© Все на этом сайте защищено</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
